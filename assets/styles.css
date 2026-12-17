@@ -584,3 +584,22 @@ html,body{overflow-x:clip}
 .book-dock{background:linear-gradient(transparent 58px,var(--sea) 58px)}
 .book-meta{color:rgba(255,255,255,.7)}
 #promos{padding-top:clamp(48px,6vw,80px)}
+/* Franja fina de descuentos bajo la reserva */
+.promo-strip{background:var(--sea);color:#fff;padding:22px 0 30px}
+.promo-row{display:flex;align-items:center;justify-content:center;gap:clamp(20px,4vw,56px);flex-wrap:wrap}
+.promo-item{display:flex;align-items:baseline;gap:8px}
+.promo-item b{font-family:var(--display);font-weight:700;font-size:22px;color:var(--gold);letter-spacing:-.01em}
+.promo-item span{color:rgba(255,255,255,.8);font-size:15px}
+.promo-link{font-size:14.5px;font-weight:500;border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:2px;transition:border-color .3s}
+.promo-link:hover{border-color:#fff}
+#promos{padding-top:22px}
+@media (max-width:760px){.promo-row{display:grid;grid-template-columns:1fr;gap:8px;justify-items:center}.promo-item b{font-size:19px}.promo-link{margin-top:6px}}
+/* Franja de descuentos discreta */
+.promo-strip{padding:14px 0 22px}
+.promo-row{gap:clamp(14px,3vw,36px)}
+.promo-item{gap:6px;font-size:14px}
+.promo-item b{font-family:var(--sans);font-weight:500;font-size:14px;color:#fff;letter-spacing:0}
+.promo-item span{font-size:14px;color:rgba(255,255,255,.7)}
+.promo-item+.promo-item::before,.promo-link::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--gold);align-self:center;margin-right:clamp(8px,1.5vw,18px)}
+.promo-link{font-size:13.5px;display:inline-flex;align-items:center;border:0;color:rgba(255,255,255,.85);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:760px){.promo-item+.promo-item::before,.promo-link::before{display:none}.promo-row{gap:4px}.promo-item b,.promo-item span{font-size:13.5px}}
