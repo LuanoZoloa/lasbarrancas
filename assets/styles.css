@@ -603,3 +603,5 @@ html,body{overflow-x:clip}
 .promo-item+.promo-item::before,.promo-link::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--gold);align-self:center;margin-right:clamp(8px,1.5vw,18px)}
 .promo-link{font-size:13.5px;display:inline-flex;align-items:center;border:0;color:rgba(255,255,255,.85);text-decoration:underline;text-underline-offset:3px}
 @media (max-width:760px){.promo-item+.promo-item::before,.promo-link::before{display:none}.promo-row{gap:4px}.promo-item b,.promo-item span{font-size:13.5px}}
+.promo-incl{text-align:center;margin:18px 0 0;font-family:var(--display);font-weight:600;font-size:clamp(19px,1.8vw,24px);letter-spacing:-.01em;color:#fff}
+.book-dock .wrap{padding-bottom:8px}
