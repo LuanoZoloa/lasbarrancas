@@ -29,10 +29,12 @@
   var header = document.querySelector(".site-header");
   var bar = document.querySelector(".mobile-bar");
   var hero = document.querySelector(".hero");
+  var waf = document.querySelector(".wa-float");
   function onScroll() {
     var y = window.scrollY;
     header.classList.toggle("solid", y > 40);
     if (bar && hero) bar.classList.toggle("show", y > hero.offsetHeight * 0.6);
+    if (waf && hero) waf.classList.toggle("show", y > hero.offsetHeight * 0.5);
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();

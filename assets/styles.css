@@ -549,3 +549,26 @@ h2 em,h3 em{font-style:normal;color:var(--sky)}
 .cta .ph img{object-position:50% 100%}
 /* Botones del club en una línea */
 .club-body .btn{font-size:14px;padding:0 18px;white-space:nowrap}
+
+/* ---- Ajustes de revisión (17/12) ---- */
+html,body{overflow-x:clip}
+/* WhatsApp flotante: aparece al bajar, para no tapar la barra de reserva */
+.wa-float{opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.wa-float.show{opacity:1;transform:none;pointer-events:auto}
+/* Links de contacto con área táctil cómoda */
+.dist a{display:inline-block;padding:10px 0;margin:-10px 0}
+/* Club en tablet: grilla visible, sin carrusel */
+@media (max-width:1080px){
+  .clubs{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin-inline:0;padding:0;scroll-snap-type:none;gap:18px}
+  .club-card{flex:none;width:auto}
+}
+/* Club en celular: cards horizontales apiladas, las 5 a la vista */
+@media (max-width:760px){
+  .clubs{grid-template-columns:1fr;gap:14px}
+  .club-card{display:grid;grid-template-columns:112px 1fr;border-radius:18px}
+  .club-card .ph{aspect-ratio:auto;height:100%;min-height:150px}
+  .club-body{padding:16px 16px 18px}
+  .club-body h3{font-size:18px;margin-bottom:4px}
+  .club-body p{font-size:14px;margin-bottom:12px}
+  .club-body .btn{height:40px;padding:0 14px;font-size:13px}
+}
