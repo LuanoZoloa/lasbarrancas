@@ -542,3 +542,10 @@ h2 em,h3 em{font-style:normal;color:var(--sky)}
 @media (max-width:1080px){.clubs{overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-24px;padding:6px 24px 24px;scrollbar-width:none}.club-card{flex:0 0 300px;scroll-snap-align:start}}
 @media (max-width:760px){.apt-row{grid-template-columns:1fr;gap:22px}.apt-row.rev .ph{order:0}.club-card{flex-basis:78%}}
 .apt-row.rev{grid-template-columns:1fr 1.35fr}@media (max-width:760px){.apt-row.rev{grid-template-columns:1fr}}
+/* Subtítulos de sección más grandes */
+.head .muted{font-size:clamp(18px,1.5vw,20px);max-width:720px;margin-inline:auto;line-height:1.55}
+/* Cierre: menos alto y foto anclada abajo para recortar el cielo vacío */
+.cta{min-height:clamp(480px,40vw,620px)}
+.cta .ph img{object-position:50% 100%}
+/* Botones del club en una línea */
+.club-body .btn{font-size:14px;padding:0 18px;white-space:nowrap}
